@@ -3,7 +3,7 @@
 
 package:
   name: r-ggmulti
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e58e71a1f93b74f0eb755a5dd46e7e05c1b9c0bba3203958791d57146c96ce91
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
